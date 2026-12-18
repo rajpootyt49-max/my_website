@@ -1,0 +1,403 @@
+<!doctype html>
+<html lang="en-PK">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>NoorGrid – Solar Subscription in Rawalpindi | Zero Upfront Solar + Battery</title>
+    <meta
+      name="description"
+      content="NoorGrid installs solar panels and smart battery backup on Rawalpindi & Islamabad homes for PKR 0 upfront. Pay a fixed monthly fee, cut your bill and keep the lights on during load-shedding."
+    />
+    <meta name="keywords" content="solar Rawalpindi, solar subscription Pakistan, solar on installments Rawalpindi, battery backup load shedding, net metering Islamabad, rent solar panels" />
+    <link rel="canonical" href="__SITE_URL__/" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta name="theme-color" content="#07061a" />
+    <meta name="geo.region" content="PK-PB" />
+    <meta name="geo.placename" content="Rawalpindi" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="NoorGrid" />
+    <meta property="og:locale" content="en_PK" />
+    <meta property="og:url" content="__SITE_URL__/" />
+    <meta property="og:title" content="NoorGrid – Solar for Rawalpindi homes, PKR 0 upfront" />
+    <meta property="og:description" content="Solar panels + smart battery on a simple monthly subscription. Lower bills, no load-shedding." />
+    <meta property="og:image" content="__SITE_URL__/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="NoorGrid – zero upfront solar subscription in Rawalpindi" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="NoorGrid – Solar for Rawalpindi homes, PKR 0 upfront" />
+    <meta name="twitter:description" content="Solar panels + smart battery on a simple monthly subscription." />
+    <meta name="twitter:image" content="__SITE_URL__/og-image.png" />
+
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": ["LocalBusiness", "HomeAndConstructionBusiness"],
+            "@id": "__SITE_URL__/#business",
+            "name": "NoorGrid",
+            "description": "Zero-upfront solar panel and battery subscription for homes in Rawalpindi and Islamabad.",
+            "url": "__SITE_URL__/",
+            "image": "__SITE_URL__/og-image.png",
+            "logo": "__SITE_URL__/favicon.svg",
+            "telephone": "+__WHATSAPP__",
+            "priceRange": "PKR",
+            "address": { "@type": "PostalAddress", "addressLocality": "Rawalpindi", "addressRegion": "Punjab", "addressCountry": "PK" },
+            "geo": { "@type": "GeoCoordinates", "latitude": 33.5651, "longitude": 73.0169 },
+            "areaServed": [{ "@type": "City", "name": "Rawalpindi" }, { "@type": "City", "name": "Islamabad" }],
+            "openingHoursSpecification": [
+              { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], "opens": "09:00", "closes": "20:00" }
+            ],
+            "makesOffer": [
+              { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Home solar subscription" } },
+              { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Smart battery backup" } },
+              { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Neighbourhood energy sharing" } }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "__SITE_URL__/#website",
+            "url": "__SITE_URL__/",
+            "name": "NoorGrid",
+            "inLanguage": "en-PK",
+            "publisher": { "@id": "__SITE_URL__/#business" }
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              { "@type": "Question", "name": "Do I really pay nothing upfront?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. NoorGrid owns the panels, inverter and battery. You pay only a fixed monthly subscription, which includes installation, insurance and maintenance." } },
+              { "@type": "Question", "name": "What happens during load-shedding?", "acceptedAnswer": { "@type": "Answer", "text": "On Smart and Max plans the battery switches on automatically in under 20 milliseconds, so fans, lights, Wi-Fi and the fridge keep running." } },
+              { "@type": "Question", "name": "Can I own the system later?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. After 36 months you can buy the system at a pre-agreed buy-out price, or keep subscribing." } },
+              { "@type": "Question", "name": "Which areas do you cover?", "acceptedAnswer": { "@type": "Answer", "text": "All of Rawalpindi and Islamabad, including Bahria Town, DHA, Saddar, Satellite Town, Chaklala, Westridge and Gulraiz." } },
+              { "@type": "Question", "name": "Do you handle net metering?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. We handle the IESCO net-metering paperwork for you, so extra power can earn credit on your bill." } }
+            ]
+          }
+        ]
+      }
+    </script>
+
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <div class="loader" id="loader" aria-hidden="true">
+      <span class="loader__word">NOORGRID</span>
+      <span class="loader__pct" id="loaderPct">0%</span>
+      <span class="loader__bar"><span id="loaderBar"></span></span>
+    </div>
+
+    <canvas id="scene" aria-hidden="true"></canvas>
+    <div class="fallback-orb" aria-hidden="true"></div>
+
+    <header class="nav" id="top">
+      <a class="nav__brand" href="#top" aria-label="NoorGrid home">
+        <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><circle cx="16" cy="16" r="7" fill="#f5b942" /><g stroke="#8b7bff" stroke-width="2" stroke-linecap="round"><path d="M16 2v4M16 26v4M2 16h4M26 16h4M6 6l3 3M23 23l3 3M26 6l-3 3M9 23l-3 3" /></g></svg>
+        <span>NoorGrid</span>
+      </a>
+      <nav aria-label="Main">
+        <ul class="nav__links" id="navLinks">
+          <li><a href="#services">Services</a></li>
+          <li><a href="#how">How it works</a></li>
+          <li><a href="#calculator">Savings</a></li>
+          <li><a href="#plans">Plans</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </nav>
+      <a class="btn btn--small" href="#contact">Get free survey</a>
+      <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Open menu"><span></span><span></span></button>
+    </header>
+
+    <main id="main">
+      <!-- HERO -->
+      <section class="hero" data-shape="0" data-side="hero" aria-labelledby="hero-title">
+        <p class="hero__bg-word" aria-hidden="true">NOORGRID</p>
+        <div class="container hero__inner">
+          <p class="eyebrow">Solar-as-a-Service · Rawalpindi &amp; Islamabad</p>
+          <h1 id="hero-title">Solar power for your home. <em>Zero upfront.</em> No more load-shedding.</h1>
+          <p class="lead">
+            NoorGrid installs solar panels and a smart battery on your roof for <strong>PKR 0</strong>. You pay one fixed monthly fee — lower than your
+            electricity bill — and we take care of everything else.
+          </p>
+          <div class="hero__cta">
+            <a class="btn" href="#calculator">Calculate my savings</a>
+            <a class="btn btn--ghost js-whatsapp" href="https://wa.me/__WHATSAPP__" target="_blank" rel="noopener">Chat on WhatsApp</a>
+          </div>
+          <dl class="stats">
+            <div><dt>Upfront cost</dt><dd>PKR 0</dd></div>
+            <div><dt>Battery switch-over</dt><dd>&lt;20 ms</dd></div>
+            <div><dt>Monitoring &amp; support</dt><dd>24/7</dd></div>
+          </dl>
+        </div>
+      </section>
+
+      <!-- SERVICES -->
+      <section class="section" id="services" data-shape="1" data-side="left" aria-labelledby="services-title">
+        <div class="container split">
+          <div class="split__spacer" aria-hidden="true"></div>
+          <div>
+            <p class="eyebrow">Our services</p>
+            <h2 id="services-title">Everything your home needs to run on sunlight</h2>
+            <p class="muted">One subscription covers equipment, installation, insurance, cleaning and repairs. If something breaks, we fix it free.</p>
+            <div class="cards">
+              <article class="card">
+                <span class="card__num">01</span>
+                <h3>Home solar subscription</h3>
+                <p>Tier-1 585 W panels and a hybrid inverter, sized to your actual usage. Installed in one day.</p>
+              </article>
+              <article class="card">
+                <span class="card__num">02</span>
+                <h3>Smart battery backup</h3>
+                <p>Lithium (LiFePO4) battery that switches on automatically when WAPDA/IESCO power goes off.</p>
+              </article>
+              <article class="card">
+                <span class="card__num">03</span>
+                <h3>Neighbourhood energy sharing</h3>
+                <p>Extra power goes to the grid through net metering and earns credit, shown live in the NoorGrid app.</p>
+              </article>
+              <article class="card">
+                <span class="card__num">04</span>
+                <h3>App, cleaning &amp; care</h3>
+                <p>See production and savings on your phone. Panels are cleaned monthly and checked remotely 24/7.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- HOW IT WORKS -->
+      <section class="section" id="how" data-shape="2" data-side="right" aria-labelledby="how-title">
+        <div class="container split split--reverse">
+          <div>
+            <p class="eyebrow">How it works</p>
+            <h2 id="how-title">From WhatsApp message to solar home in 7 days</h2>
+            <ol class="steps">
+              <li><strong>Free roof survey.</strong> Send us your last bill. An engineer visits your home at a time that suits you.</li>
+              <li><strong>Custom design.</strong> We size panels and battery for your usage and show you the exact monthly fee.</li>
+              <li><strong>One-day install.</strong> Certified team installs everything. We handle net-metering paperwork.</li>
+              <li><strong>Save every month.</strong> Pay one fixed fee. Track savings in the app. We look after the rest.</li>
+            </ol>
+          </div>
+          <div class="split__spacer" aria-hidden="true"></div>
+        </div>
+      </section>
+
+      <!-- CALCULATOR -->
+      <section class="section" id="calculator" data-shape="3" data-side="left" aria-labelledby="calc-title">
+        <div class="container split">
+          <div class="split__spacer" aria-hidden="true"></div>
+          <div class="panel">
+            <p class="eyebrow">Savings calculator</p>
+            <h2 id="calc-title">How much can you save?</h2>
+            <form id="quoteForm" class="form" novalidate>
+              <div class="form__row">
+                <label>
+                  Monthly electricity bill (PKR)
+                  <input type="number" name="bill" inputmode="numeric" min="1000" step="500" value="35000" required />
+                </label>
+                <label>
+                  Price per unit (PKR)
+                  <input type="number" name="tariff" inputmode="decimal" min="10" max="200" step="1" value="62" />
+                </label>
+              </div>
+              <fieldset class="plans-pick">
+                <legend>Plan</legend>
+                <label><input type="radio" name="plan" value="basic" /> <span>Basic</span></label>
+                <label><input type="radio" name="plan" value="smart" checked /> <span>Smart</span></label>
+                <label><input type="radio" name="plan" value="max" /> <span>Max</span></label>
+              </fieldset>
+              <button class="btn" type="submit">Calculate</button>
+              <p class="form__error" id="quoteError" role="alert"></p>
+            </form>
+            <div class="result" id="quoteResult" aria-live="polite" hidden>
+              <div class="result__big"><span>You save about</span><strong id="rSaving">—</strong><span>per month</span></div>
+              <dl class="result__grid">
+                <div><dt>System size</dt><dd id="rKw">—</dd></div>
+                <div><dt>Monthly fee</dt><dd id="rFee">—</dd></div>
+                <div><dt>Remaining grid bill</dt><dd id="rGrid">—</dd></div>
+                <div><dt>Yearly saving</dt><dd id="rYear">—</dd></div>
+                <div><dt>Backup during load-shedding</dt><dd id="rBackup">—</dd></div>
+                <div><dt>CO₂ avoided / year</dt><dd id="rCo2">—</dd></div>
+              </dl>
+              <p class="tiny muted">Estimate only. Your final price is confirmed after the free roof survey.</p>
+              <a class="btn btn--small" href="#contact" id="quoteToContact">Book a free survey with this plan</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PLANS -->
+      <section class="section" id="plans" data-shape="3" data-side="center" aria-labelledby="plans-title">
+        <div class="container">
+          <p class="eyebrow center">Plans</p>
+          <h2 id="plans-title" class="center">Simple monthly plans, no hidden charges</h2>
+          <div class="pricing">
+            <article class="price">
+              <h3>Noor Basic</h3>
+              <p class="price__amount">PKR 4,200<span>/kW per month</span></p>
+              <ul>
+                <li>Solar panels + inverter</li>
+                <li>Net metering included</li>
+                <li>Monthly cleaning</li>
+                <li>App monitoring</li>
+              </ul>
+              <a class="btn btn--ghost" href="#contact" data-plan="basic">Choose Basic</a>
+            </article>
+            <article class="price price--featured">
+              <p class="badge">Most popular</p>
+              <h3>Noor Smart</h3>
+              <p class="price__amount">+ PKR 6,500<span>/month battery</span></p>
+              <ul>
+                <li>Everything in Basic</li>
+                <li>~6 hours battery backup</li>
+                <li>Automatic load-shedding switch</li>
+                <li>Priority repairs (24 h)</li>
+              </ul>
+              <a class="btn" href="#contact" data-plan="smart">Choose Smart</a>
+            </article>
+            <article class="price">
+              <h3>Noor Max</h3>
+              <p class="price__amount">+ PKR 11,500<span>/month battery</span></p>
+              <ul>
+                <li>Everything in Smart</li>
+                <li>~12 hours battery backup</li>
+                <li>Runs 1.5-ton inverter AC</li>
+                <li>Buy-out option after 36 months</li>
+              </ul>
+              <a class="btn btn--ghost" href="#contact" data-plan="max">Choose Max</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- WHY US -->
+      <section class="section" id="why" data-shape="0" data-side="center" aria-labelledby="why-title">
+        <div class="container">
+          <p class="eyebrow center">Why NoorGrid</p>
+          <h2 id="why-title" class="center">Built for Pakistani homes and Pakistani problems</h2>
+          <div class="why">
+            <div><h3>No big loan</h3><p>Buying solar costs lakhs. With NoorGrid you start saving from month one without spending your savings.</p></div>
+            <div><h3>We carry the risk</h3><p>We own the equipment, so we insure it and repair it. If it doesn't produce, it's our problem, not yours.</p></div>
+            <div><h3>Local team</h3><p>Engineers based in Rawalpindi. Urdu and English support on WhatsApp, 9 am – 8 pm, six days a week.</p></div>
+            <div><h3>Upgrade anytime</h3><p>Bought an AC? Moved house? We resize or move your system. Cancel with 60 days' notice.</p></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ -->
+      <section class="section" id="faq" data-shape="1" data-side="center" aria-labelledby="faq-title">
+        <div class="container narrow">
+          <p class="eyebrow center">FAQ</p>
+          <h2 id="faq-title" class="center">Questions people ask us</h2>
+          <details>
+            <summary>Do I really pay nothing upfront?</summary>
+            <p>Yes. NoorGrid owns the panels, inverter and battery. You pay only a fixed monthly subscription, which includes installation, insurance and maintenance.</p>
+          </details>
+          <details>
+            <summary>What happens during load-shedding?</summary>
+            <p>On Smart and Max plans the battery switches on automatically in under 20 milliseconds, so fans, lights, Wi-Fi and the fridge keep running.</p>
+          </details>
+          <details>
+            <summary>Can I own the system later?</summary>
+            <p>Yes. After 36 months you can buy the system at a pre-agreed buy-out price, or keep subscribing.</p>
+          </details>
+          <details>
+            <summary>Which areas do you cover?</summary>
+            <p>All of Rawalpindi and Islamabad, including Bahria Town, DHA, Saddar, Satellite Town, Chaklala, Westridge and Gulraiz.</p>
+          </details>
+          <details>
+            <summary>Do you handle net metering?</summary>
+            <p>Yes. We handle the IESCO net-metering paperwork for you, so extra power can earn credit on your bill.</p>
+          </details>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section class="section" id="contact" data-shape="0" data-side="center" aria-labelledby="contact-title">
+        <div class="container split">
+          <div>
+            <p class="eyebrow">Contact</p>
+            <h2 id="contact-title">Book your free roof survey</h2>
+            <p class="muted">Leave your details and our engineer will call you within one working day. Or message us directly on WhatsApp.</p>
+            <a class="btn btn--whatsapp js-whatsapp" href="https://wa.me/__WHATSAPP__" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z" /></svg>
+              Chat on WhatsApp
+            </a>
+            <ul class="contact-list">
+              <li>📍 Serving all of Rawalpindi &amp; Islamabad</li>
+              <li>🕘 Mon – Sat, 9:00 am – 8:00 pm</li>
+            </ul>
+          </div>
+          <form id="leadForm" class="form panel" novalidate>
+            <label>
+              Full name
+              <input name="name" autocomplete="name" required minlength="2" maxlength="80" />
+            </label>
+            <label>
+              Mobile number
+              <input name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="0300 1234567" required />
+            </label>
+            <div class="form__row">
+              <label>
+                Area
+                <select name="area" required>
+                  <option value="">Choose…</option>
+                  <option>Bahria Town</option>
+                  <option>DHA</option>
+                  <option>Saddar</option>
+                  <option>Satellite Town</option>
+                  <option>Gulraiz</option>
+                  <option>Chaklala</option>
+                  <option>Westridge</option>
+                  <option>Peshawar Road</option>
+                  <option>Islamabad</option>
+                  <option>Other</option>
+                </select>
+              </label>
+              <label>
+                Plan
+                <select name="plan">
+                  <option value="basic">Noor Basic</option>
+                  <option value="smart" selected>Noor Smart</option>
+                  <option value="max">Noor Max</option>
+                </select>
+              </label>
+            </div>
+            <label>
+              Monthly bill (PKR, optional)
+              <input name="monthlyBill" type="number" inputmode="numeric" min="0" step="500" />
+            </label>
+            <label>
+              Message (optional)
+              <textarea name="message" rows="3" maxlength="1000"></textarea>
+            </label>
+            <label class="hp" aria-hidden="true">Company <input name="company" tabindex="-1" autocomplete="off" /></label>
+            <button class="btn" type="submit">Request free survey</button>
+            <p class="form__error" id="leadError" role="alert"></p>
+            <p class="form__ok" id="leadOk" role="status"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <p><strong>NoorGrid</strong> — clean, affordable power for Rawalpindi &amp; Islamabad homes.</p>
+        <p class="muted tiny">© <span id="year">2026</span> NoorGrid. Prices are estimates and may change with tariffs.</p>
+      </div>
+    </footer>
+
+    <a class="wa-float js-whatsapp" href="https://wa.me/__WHATSAPP__" target="_blank" rel="noopener" aria-label="Chat with NoorGrid on WhatsApp">
+      <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z" /></svg>
+    </a>
+
+    <noscript><style>.loader{display:none}</style></noscript>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

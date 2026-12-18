@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>NoorGrid Admin – Leads</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/src/style.css" />
+    <style>
+      body { padding: 2rem 0 4rem; }
+      table { width: 100%; border-collapse: collapse; font-size: 0.92rem; }
+      th, td { text-align: left; padding: 0.7rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+      th { color: var(--muted); font-weight: 600; }
+      .table-wrap { overflow-x: auto; margin-top: 1.5rem; }
+      .login { display: flex; gap: 0.75rem; flex-wrap: wrap; max-width: 520px; }
+      .login input { flex: 1 1 220px; }
+      .toolbar { display: flex; gap: 0.75rem; align-items: center; flex-wrap: wrap; margin-top: 1.5rem; }
+    </style>
+  </head>
+  <body>
+    <main class="container">
+      <h1 style="font-size: 2rem">Leads</h1>
+      <form class="login" id="login">
+        <label class="hp" for="key">Admin key</label>
+        <input id="key" type="password" placeholder="Admin key" autocomplete="current-password" required />
+        <button class="btn" type="submit">Show leads</button>
+      </form>
+      <p class="form__error" id="err" role="alert"></p>
+      <div class="toolbar" id="toolbar" hidden>
+        <strong id="count"></strong>
+        <button class="btn btn--ghost btn--small" id="csv" type="button">Download CSV</button>
+      </div>
+      <div class="table-wrap"><table id="table" hidden>
+        <thead><tr><th>Date</th><th>Name</th><th>Phone</th><th>Area</th><th>Plan</th><th>Bill (PKR)</th><th>Message</th></tr></thead>
+        <tbody></tbody>
+      </table></div>
+    </main>
+    <script type="module" src="/src/admin.js"></script>
+  </body>
+</html>
